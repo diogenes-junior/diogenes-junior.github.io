@@ -77,7 +77,7 @@
     padding-bottom: 25px;
 }
 
-#social-container {
+#social-container li {
     flex: 1 1 0;
     max-width: 60px;
 }
